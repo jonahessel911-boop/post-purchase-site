@@ -1,0 +1,17 @@
+export const countryCodes = [
+  { code: "NL", dial: "+31", label: "Netherlands" },
+  { code: "BE", dial: "+32", label: "Belgium" },
+  { code: "DE", dial: "+49", label: "Germany" },
+  { code: "GB", dial: "+44", label: "United Kingdom" },
+  { code: "FR", dial: "+33", label: "France" },
+  { code: "US", dial: "+1", label: "United States" },
+  { code: "ES", dial: "+34", label: "Spain" },
+  { code: "IT", dial: "+39", label: "Italy" },
+  { code: "AT", dial: "+43", label: "Austria" },
+  { code: "CH", dial: "+41", label: "Switzerland" },
+  { code: "PL", dial: "+48", label: "Poland" },
+  { code: "SE", dial: "+46", label: "Sweden" },
+  { code: "DK", dial: "+45", label: "Denmark" },
+  { code: "NO", dial: "+47", label: "Norway" },
+  { code: "IE", dial: "+353", label: "Ireland" },
+] as const;
